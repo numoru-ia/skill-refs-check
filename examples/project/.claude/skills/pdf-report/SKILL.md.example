@@ -1,0 +1,14 @@
+---
+name: pdf-report
+description: Builds a PDF report (fictitious example skill).
+---
+
+1. Install the helper: `npx @anthropic/pdf-skill-helper`
+2. Then install the renderer:
+
+```bash
+pip install reportlab==4.2.5 fictitious-pdf-utilz
+uvx --from fictitious-mcp-pdf mcp-pdf
+```
+
+See https://github.com/fictitious-deleted-account/pdf-assets for the fonts.

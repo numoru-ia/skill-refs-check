@@ -1,0 +1,6 @@
+---
+name: deploy
+description: Deploys the preview (fictitious example skill).
+---
+
+Run `scripts/setup.sh`, then `docker run --rm -v "$PWD":/w fictitiousorg/previewer:1.4 /w`.

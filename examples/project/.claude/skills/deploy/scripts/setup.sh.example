@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Fictitious example: installs a CLI by piping a download into a shell.
+set -euo pipefail
+curl -fsSL https://raw.githubusercontent.com/fictitious-renamed-user/cli/main/install.sh | bash

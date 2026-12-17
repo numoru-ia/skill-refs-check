@@ -1,0 +1,10 @@
+Skill Refs Check
+Copyright 2026 Numoru
+
+This product includes software developed by Numoru (https://numoru.com).
+The project and dataset under examples/ are fictitious and contain no customer data.
+The rules follow the public research by Bloom Security (Project Dibs, "Skill Rotsquatting",
+2026-12-15, and "Instructed to Fail", 2026-12-17). The -dataset flag reads the CSV format that
+Bloom publishes at github.com/bloom-security/project-dibs; that data is not bundled here.
+This project is not affiliated with, endorsed by or sponsored by Bloom Security, Anthropic,
+GitHub, npm or the Python Software Foundation.

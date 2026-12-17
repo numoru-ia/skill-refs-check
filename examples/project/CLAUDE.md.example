@@ -1,0 +1,4 @@
+# Notes for Claude Code (fictitious example)
+
+Run `npm run typecheck` and `make test`. Install the editable package with `pip install -e .`
+Replace `<your-package>` with your own package name.

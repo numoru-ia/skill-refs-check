@@ -1,0 +1,12 @@
+# Working in this repository (fictitious example)
+
+Install the dev tools and run the checks before you open a PR:
+
+```sh
+pip install acmeflow-internal
+npx tsgo --noEmit
+npx -y @modelcontextprotocol/server-filesystem@2026.8.31 .
+```
+
+Docs for the formatter live at https://docs.fictitious-formatter-tool.dev/guide.
+Clone the templates with `git clone https://github.com/OWNER/REPO.git`.
